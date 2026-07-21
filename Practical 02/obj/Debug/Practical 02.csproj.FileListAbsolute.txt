@@ -1,0 +1,8 @@
+C:\Colleage\.Net\LAB\Practical 02\bin\Debug\Practical 02.exe.config
+C:\Colleage\.Net\LAB\Practical 02\bin\Debug\Practical 02.exe
+C:\Colleage\.Net\LAB\Practical 02\bin\Debug\Practical 02.pdb
+C:\Colleage\.Net\LAB\Practical 02\obj\Debug\Practical 02.csproj.AssemblyReference.cache
+C:\Colleage\.Net\LAB\Practical 02\obj\Debug\Practical 02.csproj.CoreCompileInputs.cache
+C:\Colleage\.Net\LAB\Practical 02\obj\Debug\Practical 02.exe
+C:\Colleage\.Net\LAB\Practical 02\obj\Debug\Practical 02.pdb
+C:\Colleage\.Net\LAB\Practical 02\obj\Debug\Practical 02.exe.config
