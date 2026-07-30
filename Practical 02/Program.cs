@@ -120,6 +120,8 @@ namespace Practical_02
                 employee.Acceptdetails();
                 employee.Displaydetail();
                 employee.calculatesalary();
+
+                Console.ReadLine();
             }
         }
     }
